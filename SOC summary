@@ -1,0 +1,102 @@
+## 🛡️ Security Operations Center (SOC) Summary
+
+A **Security Operations Center (SOC)** is a centralized unit within an organization that uses **People, Processes, and Technology** to **detect, respond to, and prevent** cybersecurity threats. SOC teams operate 24/7 to protect critical assets and data from modern cyber attacks.
+
+---
+
+### 🎯 SOC Learning Objectives
+
+* Understand the **structure and function** of a SOC
+* Learn how **detection** and **response** are performed
+* Identify the **roles and responsibilities** within a SOC
+* Explore **core technologies** used in modern SOCs
+
+---
+
+## 🚨 Detect and Respond
+
+### 🔍 Detection Activities:
+
+1. **Detect Vulnerabilities** – E.g., unpatched systems or misconfigured devices.
+2. **Detect Unauthorized Activity** – Suspicious login attempts or compromised credentials.
+3. **Detect Policy Violations** – Breaches of company security rules.
+4. **Detect Intrusions** – Unauthorized access, malware, or network exploitation.
+
+### 🛠️ Response Activities:
+
+* Support **incident response teams** with analysis and remediation.
+* Help identify **root causes** and contain threats quickly.
+
+---
+
+## 📊 The 3 Pillars of SOC
+
+| Pillar         | Description                                                                    |
+| -------------- | ------------------------------------------------------------------------------ |
+| **People**     | Human analysts and engineers who interpret alerts and manage security systems. |
+| **Processes**  | Structured workflows for alert triage, escalation, response, and reporting.    |
+| **Technology** | Tools and platforms used for monitoring, detection, and automation.            |
+
+---
+
+## 👥 SOC Team Roles & Responsibilities
+
+| Role                      | Description                                                                     |
+| ------------------------- | ------------------------------------------------------------------------------- |
+| **SOC Analyst (Level 1)** | First responders who triage alerts and report potential incidents.              |
+| **SOC Analyst (Level 2)** | Perform deeper analysis and correlate data across systems.                      |
+| **SOC Analyst (Level 3)** | Experts who lead threat hunting, incident response, and complex investigations. |
+| **Security Engineer**     | Deploy and maintain security tools and infrastructure.                          |
+| **Detection Engineer**    | Develop rules and detection logic to identify threats.                          |
+| **SOC Manager**           | Oversee operations, processes, and communication with CISO.                     |
+
+---
+
+## 🔄 Core SOC Processes
+
+### 🧪 Alert Triage – The “5 Ws” Framework:
+
+| Question   | Example                                          |
+| ---------- | ------------------------------------------------ |
+| **What?**  | Malware detected on host GEORGE-PC               |
+| **When?**  | June 5, 2024 at 13:20                            |
+| **Where?** | In GEORGE-PC's downloads folder                  |
+| **Who?**   | User “George”                                    |
+| **Why?**   | Downloaded a pirated file from an unsafe website |
+
+### 📩 Reporting
+
+* Escalate critical alerts via ticketing systems.
+* Include full analysis, evidence, and 5Ws in the report.
+
+### 🚯 Incident Response & Forensics
+
+* Respond to high-severity alerts by:
+
+  * Containing the threat
+  * Eradicating it
+  * Recovering affected systems
+* Perform **digital forensics** to trace root causes and collect evidence.
+
+---
+
+## 🧰 Core SOC Technologies
+
+| Tool                                                 | Function                                                                                               |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **SIEM** (Security Information and Event Management) | Collects logs, correlates data, detects threats. Modern versions support UEBA and threat intelligence. |
+| **EDR** (Endpoint Detection & Response)              | Monitors endpoints, supports real-time detection and response.                                         |
+| **Firewall**                                         | Network-level barrier that filters traffic based on rules.                                             |
+| **Others**                                           | Include IDS/IPS, AV, EPP, XDR, SOAR – depending on organization needs and threat landscape.            |
+
+---
+
+### ⚙️ Example Workflow
+
+1. **SIEM** detects suspicious login at odd hours.
+2. **Level 1 Analyst** triages and raises a ticket.
+3. **Level 2 Analyst** correlates logins with malware alerts from EDR.
+4. **Level 3 Analyst** launches incident response.
+5. **Security Engineer** confirms firewall rules were bypassed and updates them.
+6. **Detection Engineer** writes a new rule to catch similar attempts in future.
+7. **SOC Manager** reports incident outcome to the CISO.
